@@ -3,3 +3,6 @@ Manzana
 Banana
 Naranja
 Fresa
+Piña /c/Users/User
+Mango
+Durazno
